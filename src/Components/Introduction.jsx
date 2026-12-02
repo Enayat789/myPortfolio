@@ -42,12 +42,12 @@ export default function Introduction() {
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-pink-500 via-purple-400 to-indigo-500 pb-1">
             Enayatullah
           </h1>
-          {/* <p className="text-base sm:text-lg md:text-xl font-light text-gray-400 leading-relaxed max-w-xl pt-1">
+          <p className="text-base sm:text-lg md:text-xl font-light text-gray-400 leading-relaxed max-w-xl pt-1">
             Building responsive, modern, and user-focused web interfaces with{" "}
             <span className="text-gray-200 font-medium">React.js</span>,{" "}
             <span className="text-gray-200 font-medium">JavaScript</span>, and{" "}
             <span className="text-gray-200 font-medium">Tailwind CSS</span>.
-          </p> */}
+          </p>
         </div>
 
         {/* Social Media Links */}

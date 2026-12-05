@@ -30,17 +30,17 @@ const ProjectsData = [
     },
   },
   {
-    image: "/registrationForm-image.png",
-    name: "Registration Form",
+    image: "/adtaskai.png",
+    name: "adTask.ai",
     about:
       "It is a straightforward yet useful React.js product showcase application. With a simple and responsive interface that offers safe Firebase user authentication, including Google and email/password login options, it lets users explore products.",
-    languages: ["HTML", "JavaScript", "CSS"],
+    languages: ["React js", "JavaScript", "Tailwind CSS"],
 
     btn: ["Demo", "Source"],
 
     links: {
-      demo: "https://registration-form-gules.vercel.app/",
-      github: "https://github.com/Enayat789/email_pass_checkForm",
+      demo: "https://ad-task-ai-assignment.vercel.app/",
+      github: "https://github.com/Enayat789/adTask-ai-assignment",
     },
   },
 
